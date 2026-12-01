@@ -9,6 +9,15 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-01 — 048dd66
+
+_Covers every rules-touching commit from 16cc2ce to 048dd66 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### united-states-to-great-britain
+
+- Requirement changed: "Rabies vaccination valid" (`rabies`) — title updated.
+
+
 ## 2026-11-20 — 1c842b3
 
 _Covers every rules-touching commit from 39341fc to 1c842b3 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
