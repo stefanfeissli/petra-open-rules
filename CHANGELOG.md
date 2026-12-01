@@ -9,6 +9,15 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-01 — 92574d6
+
+_Covers every rules-touching commit from 048dd66 to 92574d6 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### united-states-to-great-britain
+
+- Manual checklist item removed: "Travel within 5 days of your pet".
+
+
 ## 2026-12-01 — 048dd66
 
 _Covers every rules-touching commit from 16cc2ce to 048dd66 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
