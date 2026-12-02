@@ -9,6 +9,23 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-02 — 1a2c6ba
+
+_Covers every rules-touching commit from df712d5 to 1a2c6ba (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### united-states-to-colombia
+
+- Manual checklist item changed: "Pit-bull-type breeds are prohibited" — detail updated.
+
+### united-states-to-new-zealand
+
+- Manual checklist item added: "Banned breeds (Dog Control Act 1996)".
+
+### united-states-to-united-arab-emirates
+
+- Manual checklist item changed: "Check the banned-breeds list" — detail updated.
+
+
 ## 2026-12-02 — df712d5
 
 _Covers every rules-touching commit from 5be67c3 to df712d5 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
