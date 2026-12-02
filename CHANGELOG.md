@@ -9,6 +9,15 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-02 — df712d5
+
+_Covers every rules-touching commit from 5be67c3 to df712d5 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### united-states-to-colombia
+
+- Manual checklist item changed: "Antiparasitic treatment within 60 days of shipment" — required updated.
+
+
 ## 2026-12-02 — 5be67c3
 
 _Covers every rules-touching commit from 9d31eae to 5be67c3 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
