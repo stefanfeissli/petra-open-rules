@@ -9,6 +9,19 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-05 — d71f0e1
+
+_Covers every rules-touching commit from f358a16 to d71f0e1 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### united-states-to-hawaii
+
+- Requirement changed: "Microchip recorded (ISO, or bring your own reader)" (`microchip`) — title updated.
+
+### united-states-to-singapore
+
+- Requirement changed: "Microchip recorded (ISO, or bring your own reader)" (`microchip`) — title updated.
+
+
 ## 2026-12-05 — 9b6f1b5
 
 _Covers every rules-touching commit from ec00f66 to 9b6f1b5 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
