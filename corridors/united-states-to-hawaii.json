@@ -130,7 +130,7 @@
     },
     {
       "title": "Two rabies vaccinations in the pet's lifetime",
-      "detail": "Hawaii requires original certificates for 2 rabies vaccinations in the pet's lifetime, AT LEAST 30 DAYS APART, the most recent given more than 30 days before arrival and still in-date (Petra's structured check enforces the count, validity, and the most-recent-dose's 30-day-before-arrival timing, but not the gap BETWEEN the two doses — confirm that from your vet's records). Each certificate must be signed in ink by a licensed veterinarian, and must list: vaccine name, lot or serial number, booster interval, vaccination date, and vaccine lot expiration date.",
+      "detail": "Hawaii requires original certificates for 2 rabies vaccinations in the pet's lifetime, AT LEAST 30 DAYS APART, the most recent given more than 30 days before arrival (day 31 or earlier; a dose exactly 30 days before does not count) and still in-date (Petra's structured check enforces the count, validity, and the most-recent-dose's timing, but not the gap BETWEEN the two doses — confirm that from your vet's records). Each certificate must be signed in ink by a licensed veterinarian, and must list: vaccine name, lot or serial number, booster interval, vaccination date, and vaccine lot expiration date.",
       "required": true,
       "scope_notes": [],
       "class": "interpretation",
@@ -141,8 +141,8 @@
       "sources": []
     },
     {
-      "title": "OIE-FAVN titer timing: arrive 30 days–36 months after the lab receives the sample",
-      "detail": "The clock starts the day the approved lab RECEIVES the blood sample, not the draw or result date. Too early (under 30 days) or too late (over 36 months) means quarantine.",
+      "title": "OIE-FAVN titer timing: arrive more than 30 days and up to 36 months after the lab receives the sample",
+      "detail": "The clock starts the day the approved lab RECEIVES the blood sample, not the draw or result date. Too early (30 days or fewer) or too late (over 36 months) means quarantine.",
       "required": false,
       "scope_notes": [],
       "class": "interpretation",
@@ -198,7 +198,7 @@
       "applies_to": "domestic (US-state) dog/cat import to Hawaii",
       "supporting_requirements": [
         "two lifetime rabies doses",
-        "OIE-FAVN titer 30 days-36 months post-lab-receipt",
+        "OIE-FAVN titer more than 30 days (day 31 or later) to 36 months post-lab-receipt",
         "14-day health certificate",
         "direct release program"
       ]
@@ -258,7 +258,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "license_scope": "This licence (CC BY 4.0) covers Petra's own compilation, schema, and authored content in this file — the structure, the tier classification, and any Petra-authored summary text. It does NOT cover, and Petra does not license: the linked primary-source documents themselves (each \"sources\" entry links to its issuing authority's own material, which remains that authority's), third-party marks (destination authority names/marks are used descriptively, not as an endorsement), or quoted third-party source text reproduced for citation. Those remain their owners' property, under whatever terms the owner publishes them.",
   "no_warranty": "Provided \"as is\", without warranty of any kind, express or implied, including without warranty of accuracy, completeness, or fitness for a particular purpose. This file is Petra's own compilation and interpretation of publicly available material; it is not legal advice and is not a substitute for confirming current requirements directly with the destination authority before travel.",
-  "version": "ec00f66b74204ed2a2d6e42af77b10e4ca2472c2",
+  "version": "9b6f1b51b08d3ab0b22359afa3618e2b96db1012",
   "history_url": "https://github.com/stefanfeissli/petra-open-rules/commits/main/corridors/united-states-to-hawaii.json",
   "corrections": {
     "address": "stefan@petraverify.id",
