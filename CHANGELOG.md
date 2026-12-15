@@ -9,6 +9,180 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-15 — 232da91
+
+_Covers every rules-touching commit from 7c3c83e to 232da91 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### united-states-to-argentina
+
+- Requirement changed: "Argentina international veterinary certificate (USDA-endorsed)" (`ar_health_certificate`) — title updated.
+
+### united-states-to-austria
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-belgium
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-belize
+
+- Requirement changed: "Veterinary health certificate (within 14 days; USDA endorsement not required)" (`bz_health_certificate`) — title updated.
+
+### united-states-to-brazil
+
+- Requirement changed: "Certificado Veterinário Internacional (CVI, USDA-endorsed)" (`br_health_certificate`) — title updated.
+
+### united-states-to-bulgaria
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-chile
+
+- Requirement changed: "Chile Certificado Zoosanitario (USDA-endorsed)" (`cl_health_certificate`) — title updated.
+
+### united-states-to-costa-rica
+
+- Requirement changed: "Costa Rica International Veterinary Certificate (bilingual, USDA-endorsed)" (`cr_health_certificate`) — title updated.
+
+### united-states-to-croatia
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-cyprus
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-czechia
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-denmark
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-estonia
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-finland
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-france
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-germany
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-great-britain
+
+- Requirement changed: "Great Britain pet health certificate (USDA-endorsed)" (`gb_health_certificate`) — title updated.
+
+### united-states-to-greece
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-hungary
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-ireland
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-italy
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-japan
+
+- Requirement changed: "APHIS Form AC (owner declaration + health certificate, USDA-endorsed)" (`form_ac`) — title updated.
+
+### united-states-to-latvia
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-liechtenstein
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-lithuania
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-luxembourg
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-malta
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-netherlands
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-new-zealand
+
+- Requirement changed: "NZ Health Certificate A (home-country attestations, USDA-endorsed)" (`nz_health_certificate_a`) — title updated.
+- Requirement changed: "NZ Health Certificate B (pre-export inspection / seal, USDA-endorsed)" (`nz_health_certificate_b`) — title updated.
+
+### united-states-to-northern-ireland
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-norway
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-panama
+
+- Requirement changed: "Panama international health certificate (USDA-endorsed + legalized)" (`pa_health_certificate`) — title updated.
+
+### united-states-to-poland
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-portugal
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-romania
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-singapore
+
+- Requirement changed: "AVS Veterinary Health Certificate (USDA-endorsed)" (`sg_health_certificate`) — title updated.
+
+### united-states-to-slovakia
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-slovenia
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-south-korea
+
+- Requirement changed: "Korea International Health Certificate (VEHCS, USDA-endorsed within 30 days)" (`kr_health_certificate`) — title updated.
+
+### united-states-to-spain
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-sweden
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+### united-states-to-switzerland
+
+- Requirement changed: "EU Animal Health Certificate (USDA-endorsed)" (`eu_ahc`) — title updated.
+
+
 ## 2026-12-05 — d71f0e1
 
 _Covers every rules-touching commit from f358a16 to d71f0e1 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
