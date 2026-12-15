@@ -9,6 +9,131 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-15 — d7701ba
+
+_Covers every rules-touching commit from 232da91 to d7701ba (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### united-states-to-austria
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-belgium
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-bulgaria
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-croatia
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-cyprus
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-czechia
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-denmark
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-estonia
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-finland
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-france
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-germany
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-greece
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-hungary
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-ireland
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-italy
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-latvia
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-liechtenstein
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-lithuania
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-luxembourg
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-malta
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-netherlands
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-norway
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-poland
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-portugal
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-romania
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-slovakia
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-slovenia
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-spain
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-sweden
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+### united-states-to-switzerland
+
+- Manual checklist item changed: "Enter the EU within 10 days of endorsement" — detail updated.
+
+
 ## 2026-12-15 — 232da91
 
 _Covers every rules-touching commit from 7c3c83e to 232da91 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
