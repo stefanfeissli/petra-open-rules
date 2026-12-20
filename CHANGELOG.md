@@ -9,6 +9,18 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-20 — c3912a9
+
+_Covers every rules-touching commit from 87fa907 to c3912a9 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### united-states-to-hawaii
+
+- Requirement added: "Hawaii health certificate" (`hi_health_certificate`).
+- Manual checklist item removed: "CVI certifying statement: New World Screwworm freedom".
+- Manual checklist item removed: "Health certificate within 14 days of arrival".
+- Manual checklist item removed: "Tick treatment within 14 days of arrival, recorded on the certificate".
+
+
 ## 2026-12-15 — d7701ba
 
 _Covers every rules-touching commit from 232da91 to d7701ba (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._

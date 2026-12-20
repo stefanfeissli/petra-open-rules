@@ -78,6 +78,22 @@
       ]
     },
     {
+      "key": "hi_health_certificate",
+      "title": "Hawaii health certificate",
+      "description": "Your vet examines your pet and issues the original Hawaii health certificate no more than 14 days before you land. It records the tick treatment (fipronil or an equivalent product, given within the same 14 days; Revolution is not accepted) and carries DAB's screwworm statement: \"All animals were inspected and found free of evidence of New World Screwworm infestation.\"",
+      "scope_notes": [],
+      "supersedes": null,
+      "class": "interpretation",
+      "effective_from": null,
+      "effective_to": null,
+      "ambiguity": null,
+      "applicability_assumptions": null,
+      "sources": [
+        "https://dab.hawaii.gov/ai/aqs/aqs-info/",
+        "https://dab.hawaii.gov/ai/files/2019/08/AQS-39_8.21.2019.pdf"
+      ]
+    },
+    {
       "key": "identity",
       "title": "Identity attestation issued",
       "scope_notes": [],
@@ -91,18 +107,6 @@
     }
   ],
   "manual_checklist": [
-    {
-      "title": "CVI certifying statement: New World Screwworm freedom",
-      "detail": "All animals requiring a CVI (Certificate of Veterinary Inspection) for importation into Hawaii must have a certifying statement: \"All animals were inspected and found free of evidence of New World Screwworm infestation.\"",
-      "required": true,
-      "scope_notes": [],
-      "class": "interpretation",
-      "effective_from": null,
-      "effective_to": null,
-      "ambiguity": null,
-      "applicability_assumptions": null,
-      "sources": []
-    },
     {
       "title": "Apply online via HIPOP",
       "detail": "Submit your dog or cat's entry application online through HIPOP (https://hipop.ais.hawaii.gov/), with the required documents uploaded and the applicable fee paid by card, ahead of arrival — see the arrival-airport deadlines below.",
@@ -156,30 +160,6 @@
       "title": "Microchip must be implanted before (or at) the FAVN blood draw",
       "detail": "DAB's own veterinarian guidance requires the electronic microchip to be implanted prior to or when blood is drawn for the OIE-FAVN test, with the microchip number recorded on the lab submission form — a lab will not run the test without it. Petra enforces this ordering structurally when the microchip's implant date is on file.",
       "required": false,
-      "scope_notes": [],
-      "class": "interpretation",
-      "effective_from": null,
-      "effective_to": null,
-      "ambiguity": null,
-      "applicability_assumptions": null,
-      "sources": []
-    },
-    {
-      "title": "Health certificate within 14 days of arrival",
-      "detail": "A licensed vet must examine the pet and issue an ORIGINAL health certificate no more than 14 days before arrival — a photocopy is not acceptable. This is mandatory for the direct-release program.",
-      "required": true,
-      "scope_notes": [],
-      "class": "interpretation",
-      "effective_from": null,
-      "effective_to": null,
-      "ambiguity": null,
-      "applicability_assumptions": null,
-      "sources": []
-    },
-    {
-      "title": "Tick treatment within 14 days of arrival, recorded on the certificate",
-      "detail": "A tick treatment must be given within 14 days of arrival and recorded on the health certificate. Revolution® is NOT an acceptable product for this treatment.",
-      "required": true,
       "scope_notes": [],
       "class": "interpretation",
       "effective_from": null,
@@ -258,7 +238,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "license_scope": "This licence (CC BY 4.0) covers Petra's own compilation, schema, and authored content in this file — the structure, the tier classification, and any Petra-authored summary text. It does NOT cover, and Petra does not license: the linked primary-source documents themselves (each \"sources\" entry links to its issuing authority's own material, which remains that authority's), third-party marks (destination authority names/marks are used descriptively, not as an endorsement), or quoted third-party source text reproduced for citation. Those remain their owners' property, under whatever terms the owner publishes them.",
   "no_warranty": "Provided \"as is\", without warranty of any kind, express or implied, including without warranty of accuracy, completeness, or fitness for a particular purpose. This file is Petra's own compilation and interpretation of publicly available material; it is not legal advice and is not a substitute for confirming current requirements directly with the destination authority before travel.",
-  "version": "87fa907918323ecfe38529d073062d2485c48b06",
+  "version": "c3912a99266cfb6044a00c17de0cf3299d1b900f",
   "history_url": "https://github.com/stefanfeissli/petra-open-rules/commits/main/corridors/united-states-to-hawaii.json",
   "corrections": {
     "address": "stefan@petraverify.id",
