@@ -9,6 +9,16 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-20 — 9750602
+
+_Covers every rules-touching commit from c3912a9 to 9750602 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### united-states-to-hawaii
+
+- Requirement changed: "Rabies vaccination (≥2 lifetime doses)" (`rabies`) — description updated.
+- Manual checklist item removed: "Two rabies vaccinations in the pet's lifetime".
+
+
 ## 2026-12-20 — c3912a9
 
 _Covers every rules-touching commit from 87fa907 to c3912a9 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._

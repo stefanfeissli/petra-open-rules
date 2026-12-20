@@ -50,6 +50,7 @@
     {
       "key": "rabies",
       "title": "Rabies vaccination (≥2 lifetime doses)",
+      "description": "Hawaii needs two rabies vaccinations at least 30 days apart, the most recent given more than 30 days before you land. Each certificate must list the vaccine name, lot or serial number, booster interval, vaccination date, and vaccine lot expiration date.",
       "scope_notes": [],
       "supersedes": null,
       "class": "interpretation",
@@ -124,18 +125,6 @@
       "title": "Document deadline depends on your arrival airport",
       "detail": "Landing at Honolulu: your HIPOP application and documents must be submitted no less than 10 days before your pet arrives in Hawai'i to qualify for the 5-Day-Or-Less or Airport Release programs (late submission means a higher fee — $244 instead of $185 for airport release, $130 instead of $98 for re-entry). Landing at Kona, Kahului, or Līhu'e (neighbor islands): submit 30 days or more ahead of your pet's planned arrival instead.",
       "required": false,
-      "scope_notes": [],
-      "class": "interpretation",
-      "effective_from": null,
-      "effective_to": null,
-      "ambiguity": null,
-      "applicability_assumptions": null,
-      "sources": []
-    },
-    {
-      "title": "Two rabies vaccinations in the pet's lifetime",
-      "detail": "Hawaii requires original certificates for 2 rabies vaccinations in the pet's lifetime, AT LEAST 30 DAYS APART, the most recent given more than 30 days before arrival (day 31 or earlier; a dose exactly 30 days before does not count) and still in-date (Petra's structured check enforces the count, validity, and the most-recent-dose's timing, but not the gap BETWEEN the two doses — confirm that from your vet's records). Each certificate must be signed in ink by a licensed veterinarian, and must list: vaccine name, lot or serial number, booster interval, vaccination date, and vaccine lot expiration date.",
-      "required": true,
       "scope_notes": [],
       "class": "interpretation",
       "effective_from": null,
@@ -238,7 +227,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "license_scope": "This licence (CC BY 4.0) covers Petra's own compilation, schema, and authored content in this file — the structure, the tier classification, and any Petra-authored summary text. It does NOT cover, and Petra does not license: the linked primary-source documents themselves (each \"sources\" entry links to its issuing authority's own material, which remains that authority's), third-party marks (destination authority names/marks are used descriptively, not as an endorsement), or quoted third-party source text reproduced for citation. Those remain their owners' property, under whatever terms the owner publishes them.",
   "no_warranty": "Provided \"as is\", without warranty of any kind, express or implied, including without warranty of accuracy, completeness, or fitness for a particular purpose. This file is Petra's own compilation and interpretation of publicly available material; it is not legal advice and is not a substitute for confirming current requirements directly with the destination authority before travel.",
-  "version": "c3912a99266cfb6044a00c17de0cf3299d1b900f",
+  "version": "975060289303c1612e08807168aa53d99ad59250",
   "history_url": "https://github.com/stefanfeissli/petra-open-rules/commits/main/corridors/united-states-to-hawaii.json",
   "corrections": {
     "address": "stefan@petraverify.id",
