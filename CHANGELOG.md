@@ -9,6 +9,15 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-21 — 5492808
+
+_Covers every rules-touching commit from 5d53028 to 5492808 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### united-states-to-australia
+
+- Manual checklist item changed: "180-day wait after the RNATT sample reaches the lab" — detail updated.
+
+
 ## 2026-12-20 — 9750602
 
 _Covers every rules-touching commit from c3912a9 to 9750602 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
