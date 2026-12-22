@@ -9,6 +9,35 @@ change, review-date change). No hand-written entries.
 
 <!-- entries appended below by the publisher; newest first -->
 
+## 2026-12-22 — 4c4940f
+
+_Covers every rules-touching commit from 02626f4 to 4c4940f (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
+
+### australia-to-united-states
+
+- Manual checklist item changed: "CDC Dog Import Form receipt" — detail updated.
+
+### great-britain-to-united-states
+
+- Manual checklist item changed: "CDC Dog Import Form receipt" — detail updated.
+
+### ireland-to-united-states
+
+- Manual checklist item changed: "CDC Dog Import Form receipt" — detail updated.
+
+### japan-to-united-states
+
+- Manual checklist item changed: "CDC Dog Import Form receipt" — detail updated.
+
+### mexico-to-united-states
+
+- Manual checklist item changed: "CDC Dog Import Form receipt" — detail updated.
+
+### new-zealand-to-united-states
+
+- Manual checklist item changed: "CDC Dog Import Form receipt" — detail updated.
+
+
 ## 2026-12-21 — 02626f4
 
 _Covers every rules-touching commit from 5492808 to 02626f4 (more than one merge, batched by the publisher — see .github/workflows/open-rules-publish.yml)._
